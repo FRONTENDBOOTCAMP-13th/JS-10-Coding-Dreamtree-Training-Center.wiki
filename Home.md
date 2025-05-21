@@ -1,6 +1,6 @@
 <div align="center">
 
-![QuokkaDocs](https://github.com/user-attachments/assets/fce281d5-c8ba-40f3-86f4-39009c31a920)
+<img src="https://github.com/user-attachments/assets/fce281d5-c8ba-40f3-86f4-39009c31a920" height=300 width=300>
 
 ## ✨ 프로젝트를 소개합니다! ✨
 
@@ -44,7 +44,7 @@ QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어
 
 ## 👥 팀원 소개  
 
-| <img src="https://avatars.githubusercontent.com/toosign00" height=250 width=250> | <img src="https://avatars.githubusercontent.com/kkjuno" height=250 width=250> | <img src="https://avatars.githubusercontent.com/ineahe" height=250 width=250> | <img src="https://avatars.githubusercontent.com/jjmullan" height=250 width=250> |
+| <img src="https://avatars.githubusercontent.com/toosign00" height=220 width=220> | <img src="https://avatars.githubusercontent.com/kkjuno" height=220 width=220> | <img src="https://avatars.githubusercontent.com/ineahe" height=220 width=220> | <img src="https://avatars.githubusercontent.com/jjmullan" height=220 width=220> |
 |:--:|:--:|:--:|:--:|
 | **노현수** <br /> **팀장, 스크럼 마스터** | **김준오** <br /> **PO** | **송아현** <br /> **디자인** | **최영준** <br /> **문서 정리** |
 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/toosign00) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kkjuno) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ineahe) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jjmullan) |
