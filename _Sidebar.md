@@ -2,7 +2,7 @@
     <ul>
         <li><a href="https://github.com/rbgus2002/be-was/wiki/test">Git 커밋 컨벤션</a> </li>
         <li><a href="https://github.com/rbgus2002/be-was/wiki/test">네이밍 컨벤션</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test">디자인</a> </li>
+        <li><a href="https://github.com/rbgus2002/be-was/wiki/test">디자인 컨벤션</a> </li>
     </ul>
 
 <h1>회의록</h1>
