@@ -1,28 +1,28 @@
 <div align="center">
 
-![QuokkaDocs](https://github.com/user-attachments/assets/fce281d5-c8ba-40f3-86f4-39009c31a920)
+<img src="https://github.com/user-attachments/assets/fce281d5-c8ba-40f3-86f4-39009c31a920" height=300 width=300>
 
-## ✨ 프로젝트를 소개합니다! ✨
+<h2>✨ 프로젝트를 소개합니다! ✨</h2>
 
-### 🎓 프로젝트 명
+<h3>🎓 프로젝트 명</h3>
 
 QuokkaDocs
 <br />
 <br />
 
-### 📝 프로젝트 소개
+<h3>📝 프로젝트 소개</h3>
 
 QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어부터 시니어 개발자에 이르기까지 모든 수준의 개발자에게<br /> 댜양한 개발 정보를 한곳에 모아 제공합니다. 귀여운 쿼카와 함께 성장하는 개발자가 되어보세요!
 <br />
 <br />
 
-### 📅 프로젝트 기간
+<h3>📅 프로젝트 기간</h3>
 
 2025.53.09 ~ 2025.05.23
 <br />
 <br />
 
-### 🛠️ 기술 스택 / 협업 툴
+<h3>🛠️ 기술 스택 / 협업 툴</h3>
 
 | 분류          | 툴                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -32,19 +32,19 @@ QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어
 | **디자인**      | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)                                                                                                                                                                                                                                                                                                                               |
 | **배포**      | ![Netlify](https://img.shields.io/badge/netlify-%2300C7B7.svg?style=for-the-badge&logo=netlify&logoColor=white)                                                                                                                                                                                                                                                                                                                               |
 
-## 🧑‍🤝‍🧑 팀을 소개합니다!
+<h2>🧑‍🤝‍🧑 팀을 소개합니다!</h2>
 
-### 📍 팀명
+<h3>📍 팀명</h3>
 
 🌱코딩꿈나무양성소🌱
 
-## 🔥 팀 목표
+<h3>🔥 팀 목표</h3>
 
 "뭐라적을까요오"
 
-## 👥 팀원 소개  
+<h3>👥 팀원 소개</h3>  
 
-| <img src="https://avatars.githubusercontent.com/toosign00" height=250 width=250> | <img src="https://avatars.githubusercontent.com/kkjuno" height=250 width=250> | <img src="https://avatars.githubusercontent.com/ineahe" height=250 width=250> | <img src="https://avatars.githubusercontent.com/jjmullan" height=250 width=250> |
+| <img src="https://avatars.githubusercontent.com/toosign00" width=200 height=auto> | <img src="https://avatars.githubusercontent.com/kkjuno" width=200 height=auto> | <img src="https://avatars.githubusercontent.com/ineahe" width=200 height=auto> | <img src="https://avatars.githubusercontent.com/jjmullan" width=200 height=auto> |
 |:--:|:--:|:--:|:--:|
 | **노현수** <br /> **팀장, 스크럼 마스터** | **김준오** <br /> **PO** | **송아현** <br /> **디자인** | **최영준** <br /> **문서 정리** |
 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/toosign00) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kkjuno) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ineahe) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jjmullan) |
@@ -52,7 +52,7 @@ QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어
 | INFP | ISFJ | ISFJ | INFJ |
 
 
-## 데일리 스크럼
+<h2>데일리 스크럼</h2>
 
 | 일  | 월  | 화  | 수  | 목  | 금  | 토  |
 |----|----|----|----|----|----|----|
