@@ -18,7 +18,7 @@ QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어
 
 <h3>📅 프로젝트 기간</h3>
 
-2025.05.09 ~ 2025.05.23
+2025.53.09 ~ 2025.05.23
 <br />
 <br />
 
@@ -44,7 +44,7 @@ QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어
 
 <h3>👥 팀원 소개</h3>  
 
-| <img src="https://avatars.githubusercontent.com/toosign00" height=220 width=220> | <img src="https://avatars.githubusercontent.com/kkjuno" height=220 width=220> | <img src="https://avatars.githubusercontent.com/ineahe" height=220 width=220> | <img src="https://avatars.githubusercontent.com/jjmullan" height=220 width=220> |
+| <img src="https://avatars.githubusercontent.com/toosign00" width=200 height=auto> | <img src="https://avatars.githubusercontent.com/kkjuno" width=200 height=auto> | <img src="https://avatars.githubusercontent.com/ineahe" width=200 height=auto> | <img src="https://avatars.githubusercontent.com/jjmullan" width=200 height=auto> |
 |:--:|:--:|:--:|:--:|
 | **노현수** <br /> **팀장, 스크럼 마스터** | **김준오** <br /> **PO** | **송아현** <br /> **디자인** | **최영준** <br /> **문서 정리** |
 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/toosign00) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kkjuno) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ineahe) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jjmullan) |
