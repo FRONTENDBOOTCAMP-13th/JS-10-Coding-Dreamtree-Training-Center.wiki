@@ -51,7 +51,7 @@ QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어
 | [kevinsoo1014@gmail.com](mailto:kevinsoo1014@gmail.com) | [c411059@gmail.com](mailto:c411059@gmail.com) | [ineahe@gmail.com](mailto:ineahe@gmail.com) | [jjmullan24@gmail.com](mailto:jjmullan24@gmail.com) |
 | INFP | ISFJ | ISFJ | INFJ |
 
-# 
+
 <h2>데일리 스크럼</h2>
 
 | 일  | 월  | 화  | 수  | 목  | 금  | 토  |
