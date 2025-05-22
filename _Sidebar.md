@@ -21,10 +21,5 @@
             <li><a href="https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.19---데일리-스크럼">2025.05.19 데일리 스크럼</a></li>
             <li><a href="https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.20---데일리-스크럼">2025.05.20 데일리 스크럼</a></li>
             <li><a href="https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.21---데일리-스크럼">2025.05.21 데일리 스크럼</a></li>
-            <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🍺 테스트2</a> </li>
-            <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🪖 테스트3</a> </li>
-            <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🐜 테스트4</a> </li>
-            <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🌚 테스트5</a> </li>
-            <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🌊 테스트6</a> </li>
         </ul>
     </details>
