@@ -60,8 +60,7 @@ QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어
 
 <h3>🔥 팀 목표</h3>
 
-"개발자 커뮤니티에 도움이 되는 실용적인 서비스를 만들어,<br />
-함께 성장하는 개발자 생태계 구축에 기여하자!"
+"코딩꿈나무들을 위해 항상 노력하겠습니다"
 
 <h3>👥 팀원 소개</h3>  
 
@@ -133,18 +132,6 @@ npm run compile
 
 <h3>📁 프로젝트 구조</h3>
 
-```
-9RoDigital/
-├── src/
-│   ├── components/     # 재사용 가능한 컴포넌트
-│   ├── pages/         # 각 페이지별 HTML 파일
-│   ├── styles/        # CSS 및 Tailwind 스타일
-│   ├── scripts/       # TypeScript 로직 파일
-│   ├── data/          # JSON 데이터 파일
-│   └── assets/        # 이미지, 아이콘 등 정적 자원
-├── public/            # 정적 파일
-└── docs/             # 문서 및 가이드
-```
 
 <h3>⚠️ 주의사항</h3>
 
@@ -157,10 +144,11 @@ npm run compile
 | 일  | 월  | 화  | 수  | 목  | 금  | 토  |
 |-----|-----|-----|-----|-----|-----|-----|
 |     |     |     |     | 1   | 2   | 3   |
-| 4   | 5   | 6   | 7   | 8   | [9](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.05.09-데일리-스크럼)   | 10  |
-| 11  | [12](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.05.12-데일리-스크럼)  | [13](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.05.13-데일리-스크럼)  | [14](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.05.14-데일리-스크럼)  | [15](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.05.15-데일리-스크럼)  | 16  | 17  |
-| 18  | [19](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.05.19-데일리-스크럼)  | [20](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.05.20-데일리-스크럼)  | [21](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.05.21-데일리-스크럼)  | 22  | 23  | 24  |
+| 4   | 5   | 6   | 7   | 8   | [9](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.09---데일리-스크럼)   | 10  |
+| 11(https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.11---데일리-스크럼)  | [12](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.12---데일리-스크럼)  | [13](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.13---데일리-스크럼)  | [14](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.14---데일리-스크럼)  | [15](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.15---데일리-스크럼)  | 16(https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.16---데일리-스크럼)  | 17  |
+| 18  | [19](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.19---데일리-스크럼)  | [20](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.20---데일리-스크럼)  | [21](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.21---데일리-스크럼)  | 22  | 23  | 24  |
 | 25  | 26  | 27  | 28  | 29  | 30  | 31  |
 
 ## 자세한 데일리 스크럼 내용은 위 달력에서 날짜를 클릭하거나, 오른쪽 Pages에서 확인하세요!
 
+</div>
