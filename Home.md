@@ -67,6 +67,7 @@ QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어
 | 18  | [19](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.19---데일리-스크럼)  | [20](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.20---데일리-스크럼)  | [21](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.21---데일리-스크럼)  | 22  | 23  | 24  |
 | 25  | 26  | 27  | 28  | 29  | 30  | 31  |
 
-## 자세한 데일리 스크럼 내용은 위 달력에서 날짜를 클릭하거나, 오른쪽 Pages에서 확인하세요!
+### 자세한 데일리 스크럼 내용은 위 달력에서 날짜를 클릭하거나, 오른쪽 Pages나, Sidebar에서 확인하세요!
+### 다양한 협업 컨벤션 또한 오른쪽 Pages나, Sidebar에서 확인하실 수 있습니다.
 
 </div>
