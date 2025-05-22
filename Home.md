@@ -86,6 +86,7 @@ QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어
 • LocalStorage를 활용한 데이터 관리<br />
 • LocalStorage 및 bcrypt를 활용하여 프론트엔드에서의 제한적인 로그인/회원가입 기능 구현<br />
 • GitHub REST API 연동 및 실시간 데이터 처리<br />
+• 리소스 필터링 기능을 통한 즉각적인 필터링 기능 구현<br />
 • 모듈형 컴포넌트 설계로 재사용성 극대화<br />
 
 <h2>🚀 프로젝트 실행 방법</h2>
@@ -128,10 +129,6 @@ npm run build
 ```bash
 npm run compile
 ```
-
-
-<h3>📁 프로젝트 구조</h3>
-
 
 <h3>⚠️ 주의사항</h3>
 
