@@ -20,22 +20,6 @@ QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어
 <br />
 <br />
 
-<h3>🎯 주요 기능</h3>
-
-• 📚 **쿼카의 PICK! 오늘의 리소스 ♪** - 매일 새로운 학습 자료 제공<br />
-• 🔗 **깃허브 인기 레포지토리 ♪** - 인기 레포지토리 실시간 추천<br />
-• 🔍 **필터링** - 기술 스택별, 난이도별 맞춤 검색<br />
-• 💾 **개인 북마크 및 컬렉션** - 관심 있는 자료를 개인 컬렉션으로 관리<br />
-• 👤 **사용자 개인화** - 로그인 기반 맞춤형 서비스<br />
-<br />
-
-<h3>🎨 디자인 컨셉</h3>
-
-귀여운 쿼카를 마스코트로 한 친근하고 직관적인 UI/UX로,<br />
-개발 학습이 부담스럽지 않고 즐거운 경험이 되도록 설계했습니다.
-<br />
-<br />
-
 <h3>📅 프로젝트 기간</h3>
 
 2025.05.09 ~ 2025.05.23
@@ -70,70 +54,6 @@ QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어
 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/toosign00) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kkjuno) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ineahe) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jjmullan) |
 | [kevinsoo1014@gmail.com](mailto:kevinsoo1014@gmail.com) | [c411059@gmail.com](mailto:c411059@gmail.com) | [ineahe@gmail.com](mailto:ineahe@gmail.com) | [jjmullan24@gmail.com](mailto:jjmullan24@gmail.com) |
 | INFP | ISFJ | ISFJ | INFJ |
-
-<h2>🏆 프로젝트 성과</h2>
-
-<h3>📊 개발 현황</h3>
-
-• 총 8개 컴포넌트 개발 및 4개의 페이지 개발 완료<br />
-• 사용자별 개인화 기능 구현<br />
-• 다양한 브라우저 호환성 확보<br />
-• 반응형 웹 디자인 적용<br />
-
-<h3>🔧 기술적 도전</h3>
-
-• TypeScript 기반 타입 안전성 확보<br />
-• LocalStorage를 활용한 데이터 관리<br />
-• LocalStorage 및 bcrypt를 활용하여 프론트엔드에서의 제한적인 로그인/회원가입 기능 구현<br />
-• GitHub REST API 연동 및 실시간 데이터 처리<br />
-• 리소스 필터링 기능을 통한 즉각적인 필터링 기능 구현<br />
-• 모듈형 컴포넌트 설계로 재사용성 극대화<br />
-
-<h2>🚀 프로젝트 실행 방법</h2>
-
-<h3>📋 사전 준비사항</h3>
-
-• Node.js (v18.0.0 이상)<br />
-• npm<br />
-• Git<br />
-
-<h3>⚡ 빠른 시작</h3>
-
-**1️⃣ 저장소 클론**
-```bash
-git clone https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center.git
-cd JS-10-Coding-Dreamtree-Training-Center
-```
-
-**2️⃣ 의존성 설치**
-```bash
-npm install
-```
-
-**3️⃣ 개발 서버 실행**
-```bash
-npm run dev
-```
-
-**4️⃣ 브라우저에서 확인**<br />
-http://localhost:5173 에서 QuokkaDocs를 만나보세요!
-
-<h3>🔧 추가 명령어</h3>
-
-**빌드**
-```bash
-npm run build
-```
-
-**프리뷰 (빌드 결과 확인)**
-```bash
-npm run compile
-```
-
-<h3>⚠️ 주의사항</h3>
-
-• 최적의 경험을 위해 Chrome, Edge, Safari 최신 버전 사용을 권장합니다<br />
-• 북마크 기능은 로그인 후 사용 가능합니다<br />
 
 <h2>📅 데일리 스크럼</h2>
 
