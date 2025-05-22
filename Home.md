@@ -1,5 +1,3 @@
-<div align="center">
-
 <img src="https://github.com/user-attachments/assets/fce281d5-c8ba-40f3-86f4-39009c31a920" height=300 width=300>
 
 <h2>🌐 배포된 서비스</h2>
@@ -165,4 +163,3 @@ npm run compile
 
 ## 자세한 데일리 스크럼 내용은 위 달력에서 날짜를 클릭하거나, 오른쪽 Pages에서 확인하세요!
 
-</div>
