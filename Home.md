@@ -1,6 +1,6 @@
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/fce281d5-c8ba-40f3-86f4-39009c31a920" height=300 width=300>
+<img src="https://quokkadocs.netlify.app/img/og-image.png">
 <br />
 <br />
 
