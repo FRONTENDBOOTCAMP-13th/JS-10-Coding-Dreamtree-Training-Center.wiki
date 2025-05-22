@@ -2,6 +2,11 @@
 
 <img src="https://github.com/user-attachments/assets/fce281d5-c8ba-40f3-86f4-39009c31a920" height=300 width=300>
 
+<h2>🌐 배포된 서비스</h2>
+
+개발이 완료된 QuokkaDocs는 다음 링크에서 바로 체험해보실 수 있습니다:<br />
+**🔗 [QuokkaDocs 바로가기](https://quokkadocs.netlify.app)**
+
 <h2>✨ 프로젝트를 소개합니다! ✨</h2>
 
 <h3>🎓 프로젝트 명</h3>
@@ -18,10 +23,10 @@ QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어
 
 <h3>🎯 주요 기능</h3>
 
-• 📚 **오늘의 추천 리소스** - 매일 새로운 학습 자료 제공<br />
-• 🔍 **스마트 필터링** - 기술 스택별, 난이도별 맞춤 검색<br />
-• 💾 **개인 북마크** - 관심 있는 자료를 개인 컬렉션으로 관리<br />
-• 🔗 **GitHub 연동** - 인기 레포지토리 실시간 추천<br />
+• 📚 **쿼카의 PICK! 오늘의 리소스 ♪** - 매일 새로운 학습 자료 제공<br />
+• 🔗 **깃허브 인기 레포지토리 ♪** - 인기 레포지토리 실시간 추천<br />
+• 🔍 **필터링** - 기술 스택별, 난이도별 맞춤 검색<br />
+• 💾 **개인 북마크 및 컬렉션** - 관심 있는 자료를 개인 컬렉션으로 관리<br />
 • 👤 **사용자 개인화** - 로그인 기반 맞춤형 서비스<br />
 <br />
 
@@ -72,7 +77,7 @@ QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어
 
 <h3>📊 개발 현황</h3>
 
-• 총 12개 컴포넌트 개발 완료<br />
+• 총 8개 컴포넌트 개발 및 4개의 페이지 개발 완료<br />
 • 사용자별 개인화 기능 구현<br />
 • 다양한 브라우저 호환성 확보<br />
 • 반응형 웹 디자인 적용<br />
@@ -80,8 +85,9 @@ QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어
 <h3>🔧 기술적 도전</h3>
 
 • TypeScript 기반 타입 안전성 확보<br />
-• LocalStorage & IndexedDB 활용한 데이터 관리<br />
-• GitHub API 연동 및 실시간 데이터 처리<br />
+• LocalStorage를 활용한 데이터 관리<br />
+• LocalStorage 및 bcrypt를 활용하여 프론트엔드에서의 제한적인 로그인/회원가입 기능 구현<br />
+• GitHub REST API 연동 및 실시간 데이터 처리<br />
 • 모듈형 컴포넌트 설계로 재사용성 극대화<br />
 
 <h2>🚀 프로젝트 실행 방법</h2>
@@ -89,29 +95,25 @@ QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어
 <h3>📋 사전 준비사항</h3>
 
 • Node.js (v18.0.0 이상)<br />
-• npm 또는 yarn<br />
+• npm<br />
 • Git<br />
 
 <h3>⚡ 빠른 시작</h3>
 
 **1️⃣ 저장소 클론**
 ```bash
-git clone https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital.git
-cd 9RoDigital
+git clone https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center.git
+cd JS-10-Coding-Dreamtree-Training-Center
 ```
 
 **2️⃣ 의존성 설치**
 ```bash
 npm install
-# 또는
-yarn install
 ```
 
 **3️⃣ 개발 서버 실행**
 ```bash
 npm run dev
-# 또는
-yarn dev
 ```
 
 **4️⃣ 브라우저에서 확인**<br />
@@ -126,18 +128,9 @@ npm run build
 
 **프리뷰 (빌드 결과 확인)**
 ```bash
-npm run preview
+npm run compile
 ```
 
-**타입 체크**
-```bash
-npm run type-check
-```
-
-**린트 검사**
-```bash
-npm run lint
-```
 
 <h3>📁 프로젝트 구조</h3>
 
@@ -154,49 +147,11 @@ npm run lint
 └── docs/             # 문서 및 가이드
 ```
 
-<h3>🌐 배포된 서비스</h3>
-
-개발이 완료된 QuokkaDocs는 다음 링크에서 바로 체험해보실 수 있습니다:<br />
-**🔗 [QuokkaDocs 바로가기](https://your-deployment-url.netlify.app)**
-
 <h3>⚠️ 주의사항</h3>
 
 • 로컬 실행 시 브라우저의 CORS 정책으로 인해 일부 기능이 제한될 수 있습니다<br />
 • 최적의 경험을 위해 Chrome, Edge, Safari 최신 버전 사용을 권장합니다<br />
 • 북마크 기능은 로그인 후 사용 가능합니다<br />
-
-<h3>🐛 문제 해결</h3>
-
-**포트 충돌 시:**
-```bash
-npm run dev -- --port 3000
-```
-
-**캐시 문제 시:**
-```bash
-rm -rf node_modules package-lock.json
-npm install
-```
-
-**타입 에러 시:**
-```bash
-npm run type-check
-```
-
-<h2>🚀 빠른 시작</h2>
-
-<h3>📖 주요 문서</h3>
-
-• [📋 프로젝트 기획서](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/프로젝트-기획서)<br />
-• [🎨 디자인 시스템](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/디자인-시스템)<br />
-• [⚙️ 개발 가이드](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/개발-가이드)<br />
-• [🐛 이슈 & 버그 리포트](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/issues)<br />
-
-<h3>🔗 유용한 링크</h3>
-
-• [🌐 배포된 서비스](https://your-deployment-url.netlify.app)<br />
-• [📱 Figma 디자인](https://figma.com/your-design-link)<br />
-• [📝 회의록 모음](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/데일리-스크럼)<br />
 
 <h2>📅 데일리 스크럼</h2>
 
