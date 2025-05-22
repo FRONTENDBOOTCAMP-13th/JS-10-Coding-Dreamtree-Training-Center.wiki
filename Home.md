@@ -54,14 +54,15 @@ QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어
 
 <h2>데일리 스크럼</h2>
 
-| 일  | 월  | 화  | 수  | 목  | 금  | 토  |
-|----|----|----|----|----|----|----|
-|    |    |    |    |    |    | 1  |
-| 2  | 3  | 4  | 5  | 6  | 7  | 8  |
-| 9  | 10 | 11 | 12 | 13 | [14](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.03.14-%E2%80%90--First-Scrum) | 15 |
-| 16 | [17](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.03.17-%E2%80%90--Sprint) | [18](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.03.18) | [19](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.03.19) | [20](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.03.20-%E2%80%90--Sprint) | [21](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.03.21) | 22 |
-| 23 | [24](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.03.24-%E2%80%90-Sprint) | [25](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.03.25) | 26 | 27 | 28 | 29 |
-| 30 | 31 |    |    |    |    |    |
+일 | 월 | 화 | 수 | 목 | 금 | 토
+-- | -- | -- | -- | -- | -- | --
+  |   |   |   | 1 | 2 | 3
+4 | 5 | 6 | 7 | 8 | 9 | 10
+11 | 12 | 13 | 14 | 15 | 16 | 17
+18 | 19 | 20 | 21 | 22 | 23 | 24
+25 | 26 | 27 | 28 | 29 | 30 | 31
+
+
 
 ## 자세한 데일리 스크럼 내용은 위 달력에서 날짜를 클릭하거나, 오른쪽 Pages에서 확인하세요!
 </div>
