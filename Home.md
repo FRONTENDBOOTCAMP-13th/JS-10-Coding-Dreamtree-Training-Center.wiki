@@ -1,4 +1,4 @@
-<div align="center">
+
 <img src="https://github.com/user-attachments/assets/fce281d5-c8ba-40f3-86f4-39009c31a920" height=300 width=300>
 
 <h2>🌐 배포된 서비스</h2>
@@ -145,7 +145,7 @@ npm run compile
 |-----|-----|-----|-----|-----|-----|-----|
 |     |     |     |     | 1   | 2   | 3   |
 | 4   | 5   | 6   | 7   | 8   | [9](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.09---데일리-스크럼)   | 10  |
-| 11(https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.11---데일리-스크럼)  | [12](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.12---데일리-스크럼)  | [13](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.13---데일리-스크럼)  | [14](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.14---데일리-스크럼)  | [15](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.15---데일리-스크럼)  | 16(https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.16---데일리-스크럼)  | 17  |
+| [11](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.11---데일리-스크럼)  | [12](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.12---데일리-스크럼)  | [13](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.13---데일리-스크럼)  | [14](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.14---데일리-스크럼)  | [15](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.15---데일리-스크럼)  | [16](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.16---데일리-스크럼)  | 17  |
 | 18  | [19](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.19---데일리-스크럼)  | [20](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.20---데일리-스크럼)  | [21](https://github.com/FRONTENDBOOTCAMP-13th/JS-10-Coding-Dreamtree-Training-Center/wiki/2025.05.21---데일리-스크럼)  | 22  | 23  | 24  |
 | 25  | 26  | 27  | 28  | 29  | 30  | 31  |
 
