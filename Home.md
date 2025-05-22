@@ -1,3 +1,4 @@
+<div align="center">
 <img src="https://github.com/user-attachments/assets/fce281d5-c8ba-40f3-86f4-39009c31a920" height=300 width=300>
 
 <h2>🌐 배포된 서비스</h2>
