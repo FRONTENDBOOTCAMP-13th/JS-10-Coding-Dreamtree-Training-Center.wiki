@@ -7,6 +7,7 @@
 **🔗 [QuokkaDocs 바로가기](https://quokkadocs.netlify.app)**
 <br />
 <br />
+<br />
 
 <h2>✨ 프로젝트를 소개합니다! ✨</h2>
 
@@ -38,6 +39,10 @@ QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어
 | **디자인**      | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)                                                                                                                                                                                                                                                                                                                               |
 | **배포**      | ![Netlify](https://img.shields.io/badge/netlify-%2300C7B7.svg?style=for-the-badge&logo=netlify&logoColor=white)                                                                                                                                                                                                                                                                                                                               |
 
+<br />
+<br />
+<br />
+
 <h2>🧑‍🤝‍🧑 팀을 소개합니다!</h2>
 
 <h3>📍 팀명</h3>
@@ -56,6 +61,10 @@ QuokkaDocs는 개발자들을 위한 리소스 공유 플랫폼으로, 주니어
 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/toosign00) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kkjuno) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ineahe) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jjmullan) |
 | [kevinsoo1014@gmail.com](mailto:kevinsoo1014@gmail.com) | [c411059@gmail.com](mailto:c411059@gmail.com) | [ineahe@gmail.com](mailto:ineahe@gmail.com) | [jjmullan24@gmail.com](mailto:jjmullan24@gmail.com) |
 | INFP | ISFJ | ISFJ | INFJ |
+
+<br />
+<br />
+<br />
 
 <h2>📅 데일리 스크럼</h2>
 
