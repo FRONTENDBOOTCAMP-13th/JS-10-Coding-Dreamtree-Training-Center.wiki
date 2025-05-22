@@ -1,10 +1,12 @@
 
+<div align="center">
 <img src="https://github.com/user-attachments/assets/fce281d5-c8ba-40f3-86f4-39009c31a920" height=300 width=300>
+<br />
+<br />
 
-<h2>🌐 배포된 서비스</h2>
-
-개발이 완료된 QuokkaDocs는 다음 링크에서 바로 체험해보실 수 있습니다:<br />
 **🔗 [QuokkaDocs 바로가기](https://quokkadocs.netlify.app)**
+<br />
+<br />
 
 <h2>✨ 프로젝트를 소개합니다! ✨</h2>
 
